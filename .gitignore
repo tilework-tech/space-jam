@@ -19,11 +19,5 @@ env/
 .DS_Store
 Thumbs.db
 
-# Testing artifacts
-test_output.png
-test_tiled_output.png
-diff_output.png
-diff_tiled_output.png
-
 # Claude
 .claude/

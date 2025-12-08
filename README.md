@@ -8,28 +8,6 @@ This project was created in response to [Jonah Glover's Hacker News post](https:
 
 Using Nori's `webapp-testing` skill and test-driven development approach, Claude (Opus 4.5) successfully recreated the landing page with pixel-perfect accuracy.
 
-## The Approach
-
-The key differences from the original failed attempt:
-
-1. **Test-Driven Development**: A Playwright test was written first that takes screenshots and compares them pixel-by-pixel against the reference image
-2. **Nori's webapp-testing skill**: Guides Claude on using Python-driven Playwright for iterative webapp development
-3. **Autoformalization**: Converting the vague "recreate this" request into a concrete, testable objective
-
-### The Prompt
-
-```
-I am giving you:
-
-1. A full screenshot of the Space Jam 1996 landing page (screenshot.png)
-2. A directory of raw image assets extracted from the original site (files/)
-
-Your job is to recreate the landing page as faithfully as possible, matching the screenshot exactly.
-
-Use the webapp-testing skill. Take screenshots and compare against the original.
-<required>You must be pixel perfect.</required>
-```
-
 ## Project Structure
 
 ```
