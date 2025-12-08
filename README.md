@@ -4,7 +4,7 @@ A pixel-perfect recreation of the 1996 Space Jam movie website landing page, gen
 
 ## Background
 
-This project was created in response to [Jonah Glover's Hacker News post](https://j0nah.com) asking if Claude could recreate the classic Space Jam website from a screenshot. The original attempt with vanilla Claude Code (Opus 4.1) failed to produce accurate results.
+This project was created in response to [Jonah Glover's Hacker News post](https://news.ycombinator.com/item?id=46183294) asking if Claude could recreate the classic Space Jam website from a screenshot. The original attempt with vanilla Claude Code (Opus 4.1) failed to produce accurate results.
 
 Using Nori's `webapp-testing` skill and test-driven development approach, Claude (Opus 4.5) successfully recreated the landing page with pixel-perfect accuracy.
 
@@ -82,8 +82,5 @@ The `index_tiled.html` version uses the original GIF for background tiling, but 
 
 - [Full conversation transcript](./convo.txt)
 - [Nori Configs](https://github.com/tilework-tech/nori-profiles)
-- [Original blog post](https://theahura.substack.com/p/2f766ef6-ffc9-4cce-86e7-11b05b695ded)
-
-## License
-
-This is a recreation for educational/demonstration purposes. Space Jam, characters, names, and all related indicia are trademarks of Warner Bros. © 1996.
+- [Jonah's blog post](https://j0nah.com/i-failed-to-recreate-the-1996-space-jam-website-with-claude)
+- [My blog post](https://theahura.substack.com/p/i-successfully-recreated-the-1996)
