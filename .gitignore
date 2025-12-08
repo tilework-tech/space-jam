@@ -20,8 +20,10 @@ env/
 Thumbs.db
 
 # Testing artifacts
-*.png
-!files/*.png
+test_output.png
+test_tiled_output.png
+diff_output.png
+diff_tiled_output.png
 
 # Claude
 .claude/
